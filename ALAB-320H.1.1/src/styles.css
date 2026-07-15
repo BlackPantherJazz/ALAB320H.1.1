@@ -1,0 +1,37 @@
+.homepage{
+    border:3px solid rgb(193, 193, 25);
+    padding:10px;
+}
+
+.header{
+    border: 2px solid rgb(25, 136, 234);
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    margin:5px;
+}
+
+.search-bar{
+    border: 2px solid olivedrab;
+    display: flex;
+    align-items:center;
+    justify-content:center;
+    padding:4px;
+    margin:5px;
+}
+
+.homepage > div:last-child{
+    border:2px solid purple;
+    padding:5px;
+    margin: 5px;
+}
+
+
+.employee-item{
+    border: 2px solid red;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    padding:5px;
+    margin: 5px;
+}
